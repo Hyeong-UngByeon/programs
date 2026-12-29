@@ -9,6 +9,17 @@
       ],
       "versions": [
         {
+          "version": "1.1.2",
+          "date": "2026-12-29",
+          "size": 102940137,
+          "sha256": "9f21d5d50890ec3a153ad7c0c37b3370c466c1268e1069d868c761c39a57cee3",
+          "url": "https://github.com/Hyeong-UngByeon/programs/releases/download/personal-remote-v1.1.2/personal-remote-setup-1.1.2.exe",
+          "notes": [
+            "화면 위 \"공유 중\" 표시를 작은 정사각형으로 줄였습니다. 누르면 펼쳐집니다.",
+            "표시를 끌어서 원하는 자리로 옮길 수 있습니다."
+          ]
+        },
+        {
           "version": "1.1.1",
           "date": "2026-12-29",
           "size": 102937435,
