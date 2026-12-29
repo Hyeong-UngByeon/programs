@@ -9,6 +9,17 @@
       ],
       "versions": [
         {
+          "version": "1.1.1",
+          "date": "2026-12-29",
+          "size": 102937435,
+          "sha256": "2bb0e06b9336db816714c44a22ed2353d4d083353c44ce7a00022e93efd7c17b",
+          "url": "https://github.com/Hyeong-UngByeon/programs/releases/download/personal-remote-v1.1.1/personal-remote-setup-1.1.1.exe",
+          "notes": [
+            "설치한 뒤 \"시작할 수 없습니다\"가 뜨며 켜지지 않던 문제를 고쳤습니다.",
+            "켜지지 않을 때 오류 창에 이유를 보여 줍니다."
+          ]
+        },
+        {
           "version": "1.1.0",
           "date": "2026-12-29",
           "size": 102934065,
