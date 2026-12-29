@@ -12,9 +12,7 @@
   --on-accent: #ffffff;
   --border: #e7e5e1;
   --border-strong: #d3d0c9;
-  --shelf: #ded5c6;
-  --shelf-ledge: #c4b8a3;
-  --icon-shadow: 0 -1px 6px rgba(34, 42, 58, 0.14);
+  --icon-shadow: 0 1px 4px rgba(34, 42, 58, 0.16);
   --focus-ring: #1f5ad6;
 
   --radius-card: 14px;
@@ -39,8 +37,6 @@
     --on-accent: #111827;
     --border: #383835;
     --border-strong: #4d4d48;
-    --shelf: #4a443b;
-    --shelf-ledge: #5f574b;
     --icon-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
     --focus-ring: #93bdff;
   }
@@ -176,48 +172,33 @@ body {
   overflow: hidden;
 }
 
-/* 아이콘이 선반 위에 놓인다: 카드 윗부분의 바닥이 선반이다 */
+/* 아이콘·이름·버튼의 윗줄을 맞춘다 */
 .app-hero {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) 232px;
-  align-items: center;
-  gap: 28px;
-  padding: 26px 32px 0;
-  border-bottom: 9px solid var(--shelf);
-  box-shadow: inset 0 -1px 0 var(--shelf-ledge);
+  align-items: start;
+  gap: 24px;
+  padding: 22px 28px;
+  border-bottom: 1px solid var(--border);
 }
 
 .app-card--single .app-hero {
-  gap: 36px;
-  padding: 44px 44px 0;
-}
-
-.app-info,
-.app-action {
-  padding-bottom: 26px;
-}
-
-.app-card--single .app-info,
-.app-card--single .app-action {
-  padding-bottom: 40px;
-}
-
-.app-icon-shelf {
-  align-self: end;
+  gap: 28px;
+  padding: 28px 32px;
 }
 
 .app-icon-frame {
-  width: 104px;
-  height: 104px;
-  border-radius: 21px;
+  width: 88px;
+  height: 88px;
+  border-radius: 18px;
   overflow: hidden;
   box-shadow: var(--icon-shadow);
 }
 
 .app-card--single .app-icon-frame {
-  width: 156px;
-  height: 156px;
-  border-radius: 31px;
+  width: 112px;
+  height: 112px;
+  border-radius: 23px;
 }
 
 .app-icon-img {
@@ -248,9 +229,10 @@ body {
   font-size: 2.25rem;
 }
 
-/* App identity */
+/* App identity: 글자 위 빈틈만큼 올려서 아이콘·버튼 윗변과 글자 윗변을 맞춘다 */
 .app-info {
   min-width: 0;
+  margin-top: -5px;
 }
 
 .app-name {
@@ -270,7 +252,7 @@ body {
 }
 
 .app-summary {
-  margin: 8px 0 0;
+  margin: 5px 0 0;
   color: var(--text-muted);
   max-width: 52ch;
 }
@@ -289,7 +271,7 @@ body {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   gap: 0 14px;
-  margin: 14px 0 0;
+  margin: 10px 0 0;
   font-size: 0.875rem;
   line-height: 1.6;
 }
@@ -378,7 +360,7 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 14px 32px;
+  padding: 11px 28px;
   cursor: pointer;
   color: var(--text-muted);
   font-size: 0.9375rem;
@@ -388,7 +370,7 @@ body {
 }
 
 .app-card--single .app-detail-summary {
-  padding: 16px 44px;
+  padding: 12px 32px;
 }
 
 .app-detail-summary::-webkit-details-marker {
@@ -418,11 +400,11 @@ body {
   display: flex;
   flex-direction: column;
   gap: 26px;
-  padding: 4px 32px 26px;
+  padding: 4px 28px 24px;
 }
 
 .app-card--single .app-detail-body {
-  padding: 4px 44px 34px;
+  padding: 4px 32px 28px;
 }
 
 .detail-title {
@@ -568,7 +550,7 @@ summary:focus-visible {
   opacity: 0;
 }
 
-/* 좁은 화면: 선반이 카드 맨 위로 오고 글과 버튼이 그 아래에 쌓인다 */
+/* 좁은 화면: 아이콘과 글이 나란히, 버튼은 그 아래 */
 @media (max-width: 780px) {
   .page {
     padding: 20px 16px 40px;
@@ -576,37 +558,37 @@ summary:focus-visible {
 
   .app-hero,
   .app-card--single .app-hero {
-    display: block;
-    padding: 0;
-    border-bottom: 0;
-    box-shadow: none;
-  }
-
-  .app-icon-shelf {
-    padding: 22px 20px 0;
-    border-bottom: 7px solid var(--shelf);
-    box-shadow: inset 0 -1px 0 var(--shelf-ledge);
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 16px;
+    padding: 20px;
   }
 
   .app-icon-frame,
   .app-card--single .app-icon-frame {
-    width: 88px;
-    height: 88px;
-    border-radius: 18px;
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
   }
 
-  .app-card--single .app-icon-fallback {
-    font-size: 2.25rem;
+  .app-card--single .app-icon-fallback,
+  .app-card--list .app-icon-fallback {
+    font-size: 1.625rem;
   }
 
-  .app-info,
-  .app-card--single .app-info {
-    padding: 18px 20px 0;
+  .app-card--single .app-name {
+    font-size: 1.5rem;
   }
 
-  .app-action,
-  .app-card--single .app-action {
-    padding: 20px 20px 8px;
+  .app-card--single .app-summary {
+    font-size: 0.9375rem;
+  }
+
+  .app-requires {
+    display: block;
+  }
+
+  .app-action {
+    grid-column: 1 / -1;
   }
 
   .app-meta {
