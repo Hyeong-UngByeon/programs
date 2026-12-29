@@ -1,4 +1,30 @@
 {
   "schema": 1,
-  "apps": []
+  "apps": [
+    {
+      "id": "personal-remote",
+      "requires": [
+        "윈도우 10 또는 11 (64비트)",
+        "Tailscale (무료, 따로 설치하고 로그인)"
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-29",
+          "size": 102934065,
+          "sha256": "bb85d72303fabee6162b59311f440d278250f4514179c5b7e98fd72303f7da88",
+          "url": "https://github.com/Hyeong-UngByeon/programs/releases/download/personal-remote-v1.1.0/personal-remote-setup-1.1.0.exe",
+          "notes": [
+            "설치 파일 하나로 설치되고, 새 버전도 그 위에 설치하면 됩니다.",
+            "접속 주소를 제어 창에서 켜고 끕니다.",
+            "PC 이름을 바꾼 뒤에도 주소를 끌 수 있습니다.",
+            "비밀번호를 다시 정할 수 있습니다."
+          ]
+        }
+      ],
+      "name": "원격접속",
+      "summary": "다른 PC나 휴대폰의 인터넷 창에서 이 PC 화면을 보고 마우스와 키보드로 조작합니다.",
+      "icon": "icons/personal-remote.png"
+    }
+  ]
 }
